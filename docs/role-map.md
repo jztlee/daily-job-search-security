@@ -1,6 +1,6 @@
-# Patreon Security Engineer role map
+# Security Engineer role map
 
-| Patreon signal | Portfolio evidence |
+| Role signal | Portfolio evidence |
 | --- | --- |
 | Threat models and risk tradeoffs | Portal and search-team threat models, upload boundaries, key revocation tradeoff, residual-risk limits |
 | Application security | Session controls, password rate limits, webhook HMAC, replay protection, redacted logs, egress and output checks |
@@ -13,5 +13,4 @@
 | Incident response | Current-log detections, CloudTrail and Worker traces, Athena investigation tables, Security Hub mail triage, runbook, Example Corp game day |
 | Privacy and trust | Asset/data-flow inventory, redacted structured logs, public security.txt, disclosure policy, and trust-page link |
 
-The project is useful interview evidence because it connects controls to product constraints. It does not claim Patreon-scale traffic, upload volume, or incident complexity.
-
+The project is useful interview evidence because it connects controls to product constraints. It does not claim large-scale traffic, upload volume, or incident complexity.

@@ -1,6 +1,6 @@
 # Limits and honest boundaries
 
-- This is a personal portfolio about a small live portal, not a Patreon-scale platform.
+- This is a personal portfolio about a small live portal, not a large-scale platform.
 - The company application repository remains private. This repository contains no product source code, workflows copied from the company repository, Terraform state, or client data.
 - No SOC 2, ISO, or other certification is claimed.
 - Kubernetes is not production infrastructure here.
