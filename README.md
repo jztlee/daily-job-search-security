@@ -44,3 +44,6 @@ gitleaks detect --source . --no-banner
 ## Scope and disclosure
 
 This is a portfolio artifact representing security engineering responsibilities at a high level. It does not reproduce Velteca LLC source code, production configurations, internal business logic, customer/user information, or operational secrets. See [`governance-and-ir/trust-page-template.md`](governance-and-ir/trust-page-template.md) and [`governance-and-ir/security.txt`](governance-and-ir/security.txt) for public disclosure templates.
+## Existing portfolio material
+
+The existing portal-focused inventory, case study, role map, and limits documents are preserved in `docs/` and were reviewed for sanitization before integration.

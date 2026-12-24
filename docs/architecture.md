@@ -50,4 +50,6 @@ flowchart TB
 | Hash-chained audit logs | LLM09, LLM10 | Measure, Manage | RV.1, RV.3 |
 | Model/prompt pinning and integrity hashes | LLM03, LLM04 | Map, Measure | PS.2, PW.6 |
 | Spend caps, rate limits, circuit breakers | LLM06, LLM10 | Measure, Manage | PW.8, RV.1 |
-| IaC policy gates and OIDC | LLM06, LLM08 | Govern, Manage | PO.4, PW.4 |
+## Existing portal control path
+
+The portal-focused documents describe Cloudflare edge controls, Okta operator sign-in, AWS IAM Identity Center, HCP Terraform, CloudTrail, Workers Logpush, and Athena as a separate operator-controlled boundary. They remain in the preserved inventory and case-study documents without exposing identifiers or configuration values.
