@@ -1,0 +1,16 @@
+name: aws-oidc-readonly-check
+on: {push: {branches: [main]}, workflow_dispatch: {}}
+permissions: {id-token: write, contents: read}
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Assert no static AWS credentials
+        run: test -z "${AWS_ACCESS_KEY_ID:-}" && test -z "${AWS_SECRET_ACCESS_KEY:-}"
+      - uses: aws-actions/configure-aws-credentials@v4.0.2
+        with:
+          role-to-assume: arn:aws:iam::123456789012:role/example-github-readonly
+          aws-region: us-east-1
+      - run: aws sts get-caller-identity

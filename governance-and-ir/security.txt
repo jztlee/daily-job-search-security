@@ -1,0 +1,5 @@
+Contact: mailto:security@example.com
+Expires: 2027-12-31T00:00:00Z
+Preferred-Languages: en
+Canonical: https://example.com/.well-known/security.txt
+Policy: https://example.com/trust/security-reporting
